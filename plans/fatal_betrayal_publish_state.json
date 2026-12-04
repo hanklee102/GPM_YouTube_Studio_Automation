@@ -1,0 +1,104 @@
+{
+  "channel_id": "UCMj6VGrcryfva5qwMmxwsfA",
+  "published": [
+    {
+      "order": 1,
+      "episode_id": "S14E04",
+      "tail_episode_id": "S14E09",
+      "duration_min": 40.06,
+      "title": "Forensic Files 2026 💀 Deadly Love Triangle — Secret Affair Exposed 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/0g3Y3bmQSfs",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_01_S14E04_published_public.png",
+      "published_at": "2026-11-24T00:38:39",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 2,
+      "episode_id": "S14E09",
+      "tail_episode_id": "S14E03",
+      "duration_min": 40.27,
+      "title": "Forensic Files 2026 💀 Jealous Mistress Plot — 1 Dust Shoe Print 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/8Qpr_IO9ERI",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_02_S14E09_published_public.png",
+      "published_at": "2026-11-24T22:04:22",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 3,
+      "episode_id": "S14E03",
+      "tail_episode_id": "S14E18",
+      "duration_min": 40.47,
+      "title": "Forensic Files 2026 💀 Secret Paternity Lie — Luminol Staircase Clue 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/NAkxRciAnvg",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_03_S14E03_published_public.png",
+      "published_at": "2026-11-25T22:03:04",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 4,
+      "episode_id": "S14E18",
+      "tail_episode_id": "S13E05",
+      "duration_min": 40.58,
+      "title": "Forensic Files 2026 💀 Bitter Divorce Vanishing — 80 Tiny Drops 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/u-hwVJ3aYoY",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_04_S14E18_published_public.png",
+      "published_at": "2026-11-26T22:03:05",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 5,
+      "episode_id": "S13E05",
+      "tail_episode_id": "S13E04",
+      "duration_min": 40.42,
+      "title": "Forensic Files 2026 💀 Staged VHS Betrayal — Secret Affair Trap 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/lcUr1LdK92I",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_05_S13E05_published_public.png",
+      "published_at": "2026-11-27T22:03:31",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 6,
+      "episode_id": "S13E04",
+      "tail_episode_id": "S13E15",
+      "duration_min": 40.47,
+      "title": "Forensic Files 2026 💀 Nurse Husband Betrayal — 1 Tiny Needle 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/UNgcUUlWC6o",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_06_S13E04_published_public.png",
+      "published_at": "2026-11-28T22:03:25",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 7,
+      "episode_id": "S13E15",
+      "tail_episode_id": "S14E06",
+      "duration_min": 40.58,
+      "title": "Forensic Files 2026 💀 Secret Double Life — Hidden Sword Clue 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/3aGGjA4AhdQ",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_07_S13E15_published_public.png",
+      "published_at": "2026-11-29T22:03:05",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 8,
+      "episode_id": "S14E06",
+      "tail_episode_id": "S14E19",
+      "duration_min": 40.44,
+      "title": "Forensic Files 2026 💀 Fake Break-In Betrayal — Sliced Screen Lie 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/KjnANvZscDM",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_08_S14E06_published_public.png",
+      "published_at": "2026-11-30T22:03:19",
+      "status": "PUBLISHED_PUBLIC"
+    },
+    {
+      "order": 9,
+      "episode_id": "S14E19",
+      "tail_episode_id": "S14E04",
+      "duration_min": 40.1,
+      "title": "Forensic Files 2026 💀 Ex-Boyfriend Betrayal — The Mystery Key Clue 🆘 True Crime Documentary",
+      "video_url": "https://youtu.be/qHiBlP-CEBg",
+      "proof_screenshot": "D:\\GPM_YouTube_Studio_Automation\\plans\\proofs_fatal_betrayal\\Fatal_Betrayal_09_S14E19_published_public.png",
+      "published_at": "2026-12-01T22:05:36",
+      "status": "PUBLISHED_PUBLIC"
+    }
+  ]
+}

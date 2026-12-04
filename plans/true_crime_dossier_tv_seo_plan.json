@@ -1,0 +1,988 @@
+{
+  "channel": {
+    "name": "True Crime Dossier TV",
+    "handle": "@TrueCrimeDossierTV",
+    "channel_id": "UCsCMHptp7f2uooYMT__5OXA",
+    "gpm_profile": "canglonghuuhoi@gmail.com",
+    "gpm_profile_id": "e7b93037-d390-4db0-92ad-abfa7fa6aabb",
+    "video_format": "4-episode Forensic Files compilation (~80-85m, ffmpeg -c copy, no bumper; Lead #1 = Title/Thumbnail/SEO; 0% timestamps)",
+    "lead_pool": "S13E21..S13E50 (30 episodes, 0% overlap with bt39)",
+    "tail_pool": "S13E01..S13E20 + S14E01..S14E21 (41 external episodes)",
+    "unique_consecutive_edges": "90/90",
+    "temp_output_dir": "D:\\True_Crime_Dossier_TV_80M_Queue",
+    "cleanup_merged_mp4_after_publish": true,
+    "preferred_publish_time_local": "09:00",
+    "visibility": "PUBLIC"
+  },
+  "episodes": [
+    {
+      "order": 1,
+      "theme": "Group 2: Family Betrayal",
+      "lead_episode_id": "S13E25",
+      "tail_episode_ids": [
+        "S14E01",
+        "S13E08",
+        "S14E07"
+      ],
+      "sequence_4ep": [
+        "S13E25",
+        "S14E01",
+        "S13E08",
+        "S14E07"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E25\\video_xuat\\Forensic_Files_S13E25_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E01\\video_xuat\\Forensic_Files_S14E01_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E08\\video_xuat\\Forensic_Files_S13E08_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E07\\video_xuat\\Forensic_Files_S14E07_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Peter Porco Investigation — State v. Christopher Porco (Delmar, Albany County, New York)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E25\\thanh_pham_kiem_dinh\\s13e25_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_01_S13E25_1280x720.jpg",
+      "thumbnail_hook": "SON'S DEADLY LIE",
+      "thumbnail_ready": true,
+      "title": "Forensic Files 2026 💀 The Son's Deadly Lie — Thruway Camera Trap 🆘 True Crime Documentary",
+      "description": "Forensic Files 2026 💀 The Son's Deadly Lie — Thruway Camera Trap 🆘 True Crime Documentary\n\n🔴 True Crime Dossier TV Official Presentation! When a respected New York court clerk and his wife were attacked inside their quiet suburban home in Delmar, their 21-year-old college son insisted he was asleep miles away at university. But a glowing yellow Jeep caught on a midnight tollbooth camera and a trail of forged financial documents unraveled one of America's most chilling family betrayals.\n\n🔍 CASE DOSSIER — PETER & JOAN PORCO INVESTIGATION:\nInvestigators pieced together New York State Thruway EZ-Pass records, overnight tollbooth surveillance footage, home security alarm logs, and mitochondrial DNA evidence to dismantle an elaborate college alibi and expose a shocking motive hidden behind a seemingly picture-perfect family.\n\n⚖️ FORENSIC DISCIPLINES FEATURED:\n• Highway Tollbooth CCTV & Electronic EZ-Pass Timeline Reconstruction\n• Mitochondrial DNA (mtDNA) Trace Analysis & Alarm System Forensics\n• Questioned Document & Forged Loan Signature Examination\n\n🔔 SUBSCRIBE to True Crime Dossier TV for full-length forensic documentaries, cold case files, and gripping true crime marathons every week!\n\n#TrueCrimeDossierTV #ForensicFiles2026 #TrueCrimeDocumentary #FamilyBetrayal #ForensicScience #ColdCase",
+      "tags": [
+        "Forensic Files",
+        "Forensic Files 2026",
+        "true crime documentary",
+        "True Crime Dossier TV",
+        "family betrayal true crime",
+        "Christopher Porco",
+        "Peter Porco case",
+        "forensic investigation",
+        "forensic evidence",
+        "true crime marathon",
+        "crime documentary",
+        "real crime stories",
+        "detective investigation",
+        "homicide investigation",
+        "tollbooth CCTV forensics",
+        "alibi exposed true crime",
+        "cold case documentary",
+        "criminal forensics",
+        "true crime stories",
+        "crime TV shows",
+        "american true crime",
+        "Forensic Files episodes"
+      ]
+    },
+    {
+      "order": 2,
+      "theme": "Group 2: Family Betrayal",
+      "lead_episode_id": "S13E43",
+      "tail_episode_ids": [
+        "S13E06",
+        "S14E02",
+        "S13E20"
+      ],
+      "sequence_4ep": [
+        "S13E43",
+        "S13E06",
+        "S14E02",
+        "S13E20"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E43\\video_xuat\\Forensic_Files_S13E43_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E06\\video_xuat\\Forensic_Files_S13E06_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E02\\video_xuat\\Forensic_Files_S14E02_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E20\\video_xuat\\Forensic_Files_S13E20_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Patricia Whitaker Investigation — State v. Thomas Bart Whitaker (Sugar Land, Fort Bend County, Texas)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E43\\thanh_pham_kiem_dinh\\s13e43_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_02_S13E43_1280x720.jpg",
+      "thumbnail_hook": "STAGED BREAK-IN",
+      "thumbnail_ready": true,
+      "title": "Forensic Files 2026 💀 The Staged Break-In — Surviving Son Exposed 🆘 True Crime Documentary",
+      "description": "Forensic Files 2026 💀 The Staged Break-In — Surviving Son Exposed 🆘 True Crime Documentary\n\n🔴 True Crime Dossier TV Official Presentation! After a celebratory family dinner in Sugar Land, Texas, a quiet suburban home turned into a nightmare when an intruder ambushed the Whitaker family. The surviving son claimed he barely escaped with his life — until a discarded latex glove, cell phone records, and a web of college deceptions revealed the ambush was an inside job.\n\n🔍 CASE DOSSIER — THE WHITAKER FAMILY INVESTIGATION:\nDetectives noticed subtle inconsistencies in the staged burglary scene before forensic scientists recovered DNA from a latex glove left along the escape route. Combined with accomplice phone logs and financial records, investigators exposed a ruthless plot orchestrated from within the family.\n\n⚖️ FORENSIC DISCIPLINES FEATURED:\n• Trace DNA & Saliva Profiling from Escape-Route Evidence\n• Staged Crime Scene & Ballistic Trajectory Reconstruction\n• Digital Call-Detail Record & Conspiracy Timeline Mapping\n\n🔔 SUBSCRIBE to True Crime Dossier TV for full-length forensic documentaries, cold case files, and gripping true crime marathons every week!\n\n#TrueCrimeDossierTV #ForensicFiles2026 #TrueCrimeDocumentary #StagedCrimeScene #ForensicScience #TexasTrueCrime",
+      "tags": [
+        "Forensic Files",
+        "Forensic Files 2026",
+        "true crime documentary",
+        "True Crime Dossier TV",
+        "staged break in true crime",
+        "Bart Whitaker case",
+        "Sugar Land true crime",
+        "forensic investigation",
+        "forensic evidence",
+        "true crime marathon",
+        "crime documentary",
+        "real crime stories",
+        "detective investigation",
+        "homicide investigation",
+        "family betrayal documentary",
+        "DNA evidence solved",
+        "cold case documentary",
+        "criminal forensics",
+        "true crime stories",
+        "crime TV shows",
+        "american true crime",
+        "Forensic Files episodes"
+      ]
+    },
+    {
+      "order": 3,
+      "theme": "Group 2: Family Betrayal",
+      "lead_episode_id": "S13E44",
+      "tail_episode_ids": [
+        "S14E03",
+        "S13E18",
+        "S14E09"
+      ],
+      "sequence_4ep": [
+        "S13E44",
+        "S14E03",
+        "S13E18",
+        "S14E09"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E44\\video_xuat\\Forensic_Files_S13E44_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E03\\video_xuat\\Forensic_Files_S14E03_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E18\\video_xuat\\Forensic_Files_S13E18_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E09\\video_xuat\\Forensic_Files_S14E09_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Barbara Mullenix Investigation — State v. Rachael Mullenix & Ian Allen (Huntington Beach, Orange County, California)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E44\\thanh_pham_kiem_dinh\\s13e44_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_03_S13E44_1280x720.jpg",
+      "thumbnail_hook": "BETRAYED BY BLOOD",
+      "thumbnail_ready": true,
+      "title": "Forensic Files 2026 💀 Betrayed By Blood — Harbor Mystery Solved 🆘 True Crime Documentary",
+      "description": "Forensic Files 2026 💀 Betrayed By Blood — Harbor Mystery Solved 🆘 True Crime Documentary\n\n🔴 True Crime Dossier TV Official Presentation! When an unidentified woman was discovered near an exclusive Southern California yacht harbor, investigators had no immediate leads. Forensic dental records soon identified her as devoted mother Barbara Mullenix — and the trail of evidence led detectives straight back to her own home and a shocking teenage betrayal.\n\n🔍 CASE DOSSIER — THE BARBARA MULLENIX INVESTIGATION:\nThrough forensic odontology, trace evidence recovered from the family residence, and witness statements pieced together across Orange County, detectives uncovered how a bitter custody conflict and a secret teenage pact spiraled into a calculated plot.\n\n⚖️ FORENSIC DISCIPLINES FEATURED:\n• Forensic Odontology & Dental Chart Victim Identification\n• Luminol & Trace Evidence Analysis Inside the Family Home\n• Marine Drift & Harbor Recovery Scene Reconstruction\n\n🔔 SUBSCRIBE to True Crime Dossier TV for full-length forensic documentaries, cold case files, and gripping true crime marathons every week!\n\n#TrueCrimeDossierTV #ForensicFiles2026 #TrueCrimeDocumentary #BetrayedByBlood #ForensicScience #CaliforniaCrime",
+      "tags": [
+        "Forensic Files",
+        "Forensic Files 2026",
+        "true crime documentary",
+        "True Crime Dossier TV",
+        "Barbara Mullenix case",
+        "Rachael Mullenix",
+        "family betrayal true crime",
+        "forensic investigation",
+        "forensic evidence",
+        "true crime marathon",
+        "crime documentary",
+        "real crime stories",
+        "detective investigation",
+        "homicide investigation",
+        "harbor mystery solved",
+        "forensic odontology",
+        "cold case documentary",
+        "criminal forensics",
+        "true crime stories",
+        "crime TV shows",
+        "american true crime",
+        "Forensic Files episodes"
+      ]
+    },
+    {
+      "order": 4,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E31",
+      "tail_episode_ids": [
+        "S14E05",
+        "S13E03",
+        "S14E11"
+      ],
+      "sequence_4ep": [
+        "S13E31",
+        "S14E05",
+        "S13E03",
+        "S14E11"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E31\\video_xuat\\Forensic_Files_S13E31_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E05\\video_xuat\\Forensic_Files_S14E05_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E03\\video_xuat\\Forensic_Files_S13E03_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E11\\video_xuat\\Forensic_Files_S14E11_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Eric Miller Investigation — State v. Ann Miller Kontz (Raleigh, Wake County, North Carolina)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E31\\thanh_pham_kiem_dinh\\s13e31_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_04_S13E31_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 5,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E22",
+      "tail_episode_ids": [
+        "S13E01",
+        "S14E06",
+        "S13E15"
+      ],
+      "sequence_4ep": [
+        "S13E22",
+        "S13E01",
+        "S14E06",
+        "S13E15"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E22\\video_xuat\\Forensic_Files_S13E22_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E01\\video_xuat\\Forensic_Files_S13E01_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E06\\video_xuat\\Forensic_Files_S14E06_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E15\\video_xuat\\Forensic_Files_S13E15_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Bob Bosley Investigation — State v. Amy Bosley (Alexandria, Campbell County, Kentucky)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E22\\thanh_pham_kiem_dinh\\s13e22_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_05_S13E22_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 6,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E23",
+      "tail_episode_ids": [
+        "S14E04",
+        "S13E13",
+        "S14E10"
+      ],
+      "sequence_4ep": [
+        "S13E23",
+        "S14E04",
+        "S13E13",
+        "S14E10"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E23\\video_xuat\\Forensic_Files_S13E23_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E04\\video_xuat\\Forensic_Files_S14E04_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E13\\video_xuat\\Forensic_Files_S13E13_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E10\\video_xuat\\Forensic_Files_S14E10_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Florence Unger Investigation — State v. Mark Unger (Watervale, Benzie County, Michigan)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E23\\thanh_pham_kiem_dinh\\s13e23_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_06_S13E23_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 7,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E28",
+      "tail_episode_ids": [
+        "S14E12",
+        "S13E04",
+        "S14E18"
+      ],
+      "sequence_4ep": [
+        "S13E28",
+        "S14E12",
+        "S13E04",
+        "S14E18"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E28\\video_xuat\\Forensic_Files_S13E28_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E12\\video_xuat\\Forensic_Files_S14E12_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E04\\video_xuat\\Forensic_Files_S13E04_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E18\\video_xuat\\Forensic_Files_S14E18_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Michelle Herndon Investigation — State v. Oliver O'Quinn (Gainesville, Alachua County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E28\\thanh_pham_kiem_dinh\\s13e28_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_07_S13E28_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 8,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E38",
+      "tail_episode_ids": [
+        "S13E16",
+        "S14E13",
+        "S13E10"
+      ],
+      "sequence_4ep": [
+        "S13E38",
+        "S13E16",
+        "S14E13",
+        "S13E10"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E38\\video_xuat\\Forensic_Files_S13E38_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E16\\video_xuat\\Forensic_Files_S13E16_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E13\\video_xuat\\Forensic_Files_S14E13_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E10\\video_xuat\\Forensic_Files_S13E10_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Julie Estes Investigation — State v. James Kenneth Elmen Jr. (Jacksonville, Duval County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E38\\thanh_pham_kiem_dinh\\s13e38_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_08_S13E38_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 9,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E39",
+      "tail_episode_ids": [
+        "S14E08",
+        "S13E11",
+        "S14E14"
+      ],
+      "sequence_4ep": [
+        "S13E39",
+        "S14E08",
+        "S13E11",
+        "S14E14"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E39\\video_xuat\\Forensic_Files_S13E39_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E08\\video_xuat\\Forensic_Files_S14E08_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E11\\video_xuat\\Forensic_Files_S13E11_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E14\\video_xuat\\Forensic_Files_S14E14_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The David Nixon Investigation — State v. Tracey Frame (Panama City, Bay County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E39\\thanh_pham_kiem_dinh\\s13e39_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_09_S13E39_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 10,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E50",
+      "tail_episode_ids": [
+        "S14E16",
+        "S13E19",
+        "S14E20"
+      ],
+      "sequence_4ep": [
+        "S13E50",
+        "S14E16",
+        "S13E19",
+        "S14E20"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E50\\video_xuat\\Forensic_Files_S13E50_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E16\\video_xuat\\Forensic_Files_S14E16_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E19\\video_xuat\\Forensic_Files_S13E19_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E20\\video_xuat\\Forensic_Files_S14E20_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Shamaia Smith Investigation — State v. Kenneth Otto (East Hartford, Hartford County, Connecticut)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E50\\thanh_pham_kiem_dinh\\s13e50_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_10_S13E50_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 11,
+      "theme": "Group 1: Spousal Betrayal & Poison",
+      "lead_episode_id": "S13E46",
+      "tail_episode_ids": [
+        "S13E14",
+        "S14E17",
+        "S13E05"
+      ],
+      "sequence_4ep": [
+        "S13E46",
+        "S13E14",
+        "S14E17",
+        "S13E05"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E46\\video_xuat\\Forensic_Files_S13E46_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E14\\video_xuat\\Forensic_Files_S13E14_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E17\\video_xuat\\Forensic_Files_S14E17_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E05\\video_xuat\\Forensic_Files_S13E05_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Glenda Furch Investigation — State v. Rodney Owens (Fort Worth, Tarrant County, Texas)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E46\\thanh_pham_kiem_dinh\\s13e46_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_11_S13E46_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 12,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E47",
+      "tail_episode_ids": [
+        "S14E15",
+        "S13E09",
+        "S14E21"
+      ],
+      "sequence_4ep": [
+        "S13E47",
+        "S14E15",
+        "S13E09",
+        "S14E21"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E47\\video_xuat\\Forensic_Files_S13E47_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E15\\video_xuat\\Forensic_Files_S14E15_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E09\\video_xuat\\Forensic_Files_S13E09_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E21\\video_xuat\\Forensic_Files_S14E21_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Martha Crutchley Investigation — State v. Erika Sifrit (Ocean City, Worcester County, Maryland)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E47\\thanh_pham_kiem_dinh\\s13e47_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_12_S13E47_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 13,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E32",
+      "tail_episode_ids": [
+        "S14E19",
+        "S13E17",
+        "S14E02"
+      ],
+      "sequence_4ep": [
+        "S13E32",
+        "S14E19",
+        "S13E17",
+        "S14E02"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E32\\video_xuat\\Forensic_Files_S13E32_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E19\\video_xuat\\Forensic_Files_S14E19_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E17\\video_xuat\\Forensic_Files_S13E17_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E02\\video_xuat\\Forensic_Files_S14E02_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Megan Barroso Investigation — State v. Vincent Sanchez (Albuquerque, Bernalillo County, New Mexico)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E32\\thanh_pham_kiem_dinh\\s13e32_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_13_S13E32_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 14,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E33",
+      "tail_episode_ids": [
+        "S13E12",
+        "S14E03",
+        "S13E07"
+      ],
+      "sequence_4ep": [
+        "S13E33",
+        "S13E12",
+        "S14E03",
+        "S13E07"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E33\\video_xuat\\Forensic_Files_S13E33_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E12\\video_xuat\\Forensic_Files_S13E12_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E03\\video_xuat\\Forensic_Files_S14E03_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E07\\video_xuat\\Forensic_Files_S13E07_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Joshan Ashbrook Investigation — State v. Phillup Partin (Pasco County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E33\\thanh_pham_kiem_dinh\\s13e33_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_14_S13E33_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 15,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E34",
+      "tail_episode_ids": [
+        "S14E06",
+        "S13E02",
+        "S14E12"
+      ],
+      "sequence_4ep": [
+        "S13E34",
+        "S14E06",
+        "S13E02",
+        "S14E12"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E34\\video_xuat\\Forensic_Files_S13E34_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E06\\video_xuat\\Forensic_Files_S14E06_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E02\\video_xuat\\Forensic_Files_S13E02_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E12\\video_xuat\\Forensic_Files_S14E12_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Renee Powell Investigation — State v. Robert Parker (Seattle, King County, Washington)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E34\\thanh_pham_kiem_dinh\\s13e34_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_15_S13E34_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 16,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E35",
+      "tail_episode_ids": [
+        "S14E09",
+        "S13E03",
+        "S14E15"
+      ],
+      "sequence_4ep": [
+        "S13E35",
+        "S14E09",
+        "S13E03",
+        "S14E15"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E35\\video_xuat\\Forensic_Files_S13E35_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E09\\video_xuat\\Forensic_Files_S14E09_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E03\\video_xuat\\Forensic_Files_S13E03_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E15\\video_xuat\\Forensic_Files_S14E15_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Olamide Adeyooye Investigation — State v. Maurice Wallace (Normal, McLean County, Illinois)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E35\\thanh_pham_kiem_dinh\\s13e35_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_16_S13E35_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 17,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E24",
+      "tail_episode_ids": [
+        "S13E01",
+        "S14E18",
+        "S13E15"
+      ],
+      "sequence_4ep": [
+        "S13E24",
+        "S13E01",
+        "S14E18",
+        "S13E15"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E24\\video_xuat\\Forensic_Files_S13E24_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E01\\video_xuat\\Forensic_Files_S13E01_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E18\\video_xuat\\Forensic_Files_S14E18_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E15\\video_xuat\\Forensic_Files_S13E15_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Michelle Johnson Investigation — State v. Luke Hassler (Guerneville, Sonoma County, California)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E24\\thanh_pham_kiem_dinh\\s13e24_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_17_S13E24_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 18,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E29",
+      "tail_episode_ids": [
+        "S14E01",
+        "S13E13",
+        "S14E07"
+      ],
+      "sequence_4ep": [
+        "S13E29",
+        "S14E01",
+        "S13E13",
+        "S14E07"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E29\\video_xuat\\Forensic_Files_S13E29_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E01\\video_xuat\\Forensic_Files_S14E01_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E13\\video_xuat\\Forensic_Files_S13E13_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E07\\video_xuat\\Forensic_Files_S14E07_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Cory Parker Investigation — State v. Robert Denny (Jacksonville, Duval County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E29\\thanh_pham_kiem_dinh\\s13e29_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_18_S13E29_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 19,
+      "theme": "Group 3: Predators & Abduction",
+      "lead_episode_id": "S13E45",
+      "tail_episode_ids": [
+        "S14E04",
+        "S13E18",
+        "S14E21"
+      ],
+      "sequence_4ep": [
+        "S13E45",
+        "S14E04",
+        "S13E18",
+        "S14E21"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E45\\video_xuat\\Forensic_Files_S13E45_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E04\\video_xuat\\Forensic_Files_S14E04_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E18\\video_xuat\\Forensic_Files_S13E18_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E21\\video_xuat\\Forensic_Files_S14E21_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Carrie Nelson Investigation — State v. Randy Leeroyal Swaney (Luverne, Rock County, Minnesota)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E45\\thanh_pham_kiem_dinh\\s13e45_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_19_S13E45_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 20,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E36",
+      "tail_episode_ids": [
+        "S13E16",
+        "S14E10",
+        "S13E10"
+      ],
+      "sequence_4ep": [
+        "S13E36",
+        "S13E16",
+        "S14E10",
+        "S13E10"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E36\\video_xuat\\Forensic_Files_S13E36_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E16\\video_xuat\\Forensic_Files_S13E16_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E10\\video_xuat\\Forensic_Files_S14E10_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E10\\video_xuat\\Forensic_Files_S13E10_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Karen Pannell Investigation — State v. Tim Permenter (Oldsmar, Pinellas County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E36\\thanh_pham_kiem_dinh\\s13e36_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_20_S13E36_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 21,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E21",
+      "tail_episode_ids": [
+        "S14E05",
+        "S13E08",
+        "S14E11"
+      ],
+      "sequence_4ep": [
+        "S13E21",
+        "S14E05",
+        "S13E08",
+        "S14E11"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E21\\video_xuat\\Forensic_Files_S13E21_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E05\\video_xuat\\Forensic_Files_S14E05_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E08\\video_xuat\\Forensic_Files_S13E08_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E11\\video_xuat\\Forensic_Files_S14E11_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Kay Robinson Investigation — State v. Mark Eskridge (Laurel, Sussex County, Delaware)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E21\\thanh_pham_kiem_dinh\\s13e21_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_21_S13E21_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 22,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E37",
+      "tail_episode_ids": [
+        "S14E13",
+        "S13E19",
+        "S14E19"
+      ],
+      "sequence_4ep": [
+        "S13E37",
+        "S14E13",
+        "S13E19",
+        "S14E19"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E37\\video_xuat\\Forensic_Files_S13E37_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E13\\video_xuat\\Forensic_Files_S14E13_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E19\\video_xuat\\Forensic_Files_S13E19_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E19\\video_xuat\\Forensic_Files_S14E19_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Stephen Holmes Investigation — State v. Wilson Santeel (Tampa, Hillsborough County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E37\\thanh_pham_kiem_dinh\\s13e37_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_22_S13E37_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 23,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E41",
+      "tail_episode_ids": [
+        "S13E11",
+        "S14E08",
+        "S13E05"
+      ],
+      "sequence_4ep": [
+        "S13E41",
+        "S13E11",
+        "S14E08",
+        "S13E05"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E41\\video_xuat\\Forensic_Files_S13E41_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E11\\video_xuat\\Forensic_Files_S13E11_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E08\\video_xuat\\Forensic_Files_S14E08_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E05\\video_xuat\\Forensic_Files_S13E05_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Beverly Mauck Investigation — State v. Daniel Tavares (Graham, Pierce County, Washington)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E41\\thanh_pham_kiem_dinh\\s13e41_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_23_S13E41_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 24,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E42",
+      "tail_episode_ids": [
+        "S14E16",
+        "S13E06",
+        "S14E20"
+      ],
+      "sequence_4ep": [
+        "S13E42",
+        "S14E16",
+        "S13E06",
+        "S14E20"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E42\\video_xuat\\Forensic_Files_S13E42_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E16\\video_xuat\\Forensic_Files_S14E16_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E06\\video_xuat\\Forensic_Files_S13E06_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E20\\video_xuat\\Forensic_Files_S14E20_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Crystal Perry Investigation — State v. Michael Hutchinson (Bridgton, Cumberland County, Maine)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E42\\thanh_pham_kiem_dinh\\s13e42_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_24_S13E42_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 25,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E48",
+      "tail_episode_ids": [
+        "S14E14",
+        "S13E14",
+        "S14E02"
+      ],
+      "sequence_4ep": [
+        "S13E48",
+        "S14E14",
+        "S13E14",
+        "S14E02"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E48\\video_xuat\\Forensic_Files_S13E48_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E14\\video_xuat\\Forensic_Files_S14E14_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E14\\video_xuat\\Forensic_Files_S13E14_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E02\\video_xuat\\Forensic_Files_S14E02_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Kathryn Odom Investigation — State v. Greg Marquardt (Spring, Harris County, Texas)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E48\\thanh_pham_kiem_dinh\\s13e48_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_25_S13E48_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 26,
+      "theme": "Group 4: Home Invasion & Robbery",
+      "lead_episode_id": "S13E26",
+      "tail_episode_ids": [
+        "S13E09",
+        "S14E17",
+        "S13E20"
+      ],
+      "sequence_4ep": [
+        "S13E26",
+        "S13E09",
+        "S14E17",
+        "S13E20"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E26\\video_xuat\\Forensic_Files_S13E26_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E09\\video_xuat\\Forensic_Files_S13E09_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E17\\video_xuat\\Forensic_Files_S14E17_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E20\\video_xuat\\Forensic_Files_S13E20_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Rodney Hartman Investigation — State v. Virginia Russell (Minneapolis, Hennepin County, Minnesota)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E26\\thanh_pham_kiem_dinh\\s13e26_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_26_S13E26_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 27,
+      "theme": "Group 5: Workplace Rivalry & Fraud",
+      "lead_episode_id": "S13E40",
+      "tail_episode_ids": [
+        "S14E01",
+        "S13E04",
+        "S14E07"
+      ],
+      "sequence_4ep": [
+        "S13E40",
+        "S14E01",
+        "S13E04",
+        "S14E07"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E40\\video_xuat\\Forensic_Files_S13E40_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E01\\video_xuat\\Forensic_Files_S14E01_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E04\\video_xuat\\Forensic_Files_S13E04_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E07\\video_xuat\\Forensic_Files_S14E07_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Brian Stidham Investigation — State v. Bradley Schwartz (Tucson, Pima County, Arizona)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E40\\thanh_pham_kiem_dinh\\s13e40_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_27_S13E40_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 28,
+      "theme": "Group 5: Workplace Rivalry & Fraud",
+      "lead_episode_id": "S13E27",
+      "tail_episode_ids": [
+        "S14E03",
+        "S13E12",
+        "S14E09"
+      ],
+      "sequence_4ep": [
+        "S13E27",
+        "S14E03",
+        "S13E12",
+        "S14E09"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E27\\video_xuat\\Forensic_Files_S13E27_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E03\\video_xuat\\Forensic_Files_S14E03_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E12\\video_xuat\\Forensic_Files_S13E12_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E09\\video_xuat\\Forensic_Files_S14E09_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Brian Plawer Investigation — State v. Richard Dean White (Oakwood, Vermilion County, Illinois)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E27\\thanh_pham_kiem_dinh\\s13e27_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_28_S13E27_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 29,
+      "theme": "Group 5: Workplace Rivalry & Fraud",
+      "lead_episode_id": "S13E30",
+      "tail_episode_ids": [
+        "S13E07",
+        "S14E04",
+        "S13E02"
+      ],
+      "sequence_4ep": [
+        "S13E30",
+        "S13E07",
+        "S14E04",
+        "S13E02"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E30\\video_xuat\\Forensic_Files_S13E30_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E07\\video_xuat\\Forensic_Files_S13E07_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E04\\video_xuat\\Forensic_Files_S14E04_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E02\\video_xuat\\Forensic_Files_S13E02_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Wesley Person Investigation — State v. Lawrence Polanski (Baltimore, Maryland)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E30\\thanh_pham_kiem_dinh\\s13e30_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_29_S13E30_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    },
+    {
+      "order": 30,
+      "theme": "Group 5: Workplace Rivalry & Fraud",
+      "lead_episode_id": "S13E49",
+      "tail_episode_ids": [
+        "S14E05",
+        "S13E17",
+        "S14E11"
+      ],
+      "sequence_4ep": [
+        "S13E49",
+        "S14E05",
+        "S13E17",
+        "S14E11"
+      ],
+      "source_mp4s": [
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E49\\video_xuat\\Forensic_Files_S13E49_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E05\\video_xuat\\Forensic_Files_S14E05_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E17\\video_xuat\\Forensic_Files_S13E17_Remotion_NVENC.mp4",
+        "D:\\True_Crime_Documentary_Full_Package\\episodes\\S14E11\\video_xuat\\Forensic_Files_S14E11_Remotion_NVENC.mp4"
+      ],
+      "case_label": "The Denise O'Neill Investigation — State v. Luis Caballero (West Palm Beach, Palm Beach County, Florida)",
+      "source_thumbnail_path": "D:\\True_Crime_Documentary_Full_Package\\episodes\\S13E49\\thanh_pham_kiem_dinh\\s13e49_youtube_thumbnail_1280x720.jpg",
+      "thumbnail_path": "D:\\GPM_YouTube_Studio_Automation\\branding_proposals\\rebrand_true_crime_proposals\\option_1_true_crime_dossier_tv\\thumbnails\\TCD_30_S13E49_1280x720.jpg",
+      "thumbnail_hook": "",
+      "thumbnail_ready": false,
+      "title": "",
+      "description": "",
+      "tags": []
+    }
+  ]
+}
